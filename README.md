@@ -6,7 +6,7 @@
 ---
 
 ## 👨‍💻 About Me  
-- 🌱 Currently learning **Data Structures & Algorithms (DSA) in C**  
+- 🌱 Currently learning **Data Structures & Algorithms (DSA) **  
 - 💡 Interested in **Web Development, Problem Solving, and AI/ML**  
 - 🚀 Exploring open-source contributions and building personal projects  
 - 📚 Passionate about learning and applying new technologies  
