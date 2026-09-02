@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Avishek Sah  
 
-🎓 **2nd Year | Computer Science & Engineering**  
+🎓 **3rd Year | Computer Science & Engineering**  
 🏫 **National Institute of Technology, Meghalaya**  
 
 ---
